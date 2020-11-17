@@ -25,6 +25,7 @@ And my OPRS client Run command looks like:
 If you think you might add changes or updates to any of the Illumine plugins (iUtils, iPowerskiller etc.) you will need to Fork my repository and use the URL of your fork instead of the URL for this repository when adding it to IntelliJ. To fork my repo, go to my repository in github and click **Fork** at the top right.
 Contributing is highly encouraged and what this entire repository and community is about.
 
+### New Project
 1. In IntellIj create a new project using **File -> New -> New Project from Version Control**
 2. In the following window provide the **URL**, **Directory **and click **Clone**
 
@@ -33,3 +34,9 @@ Contributing is highly encouraged and what this entire repository and community 
 * **Directory:** Your filepath, this can be anything but make sure you know where it is!
 
 [[https://i.imgur.com/hpLEzvQ.png|New from Git]]
+
+3. The project will open in a new IntelliJ window. Wait for it to finish loading (small loading bar down the bottom right) then close this Project window.
+
+4. Back in the IntelliJ project window containing the OPRS client and official OPRS plugins on the Gradle pane (Right-hand side) click the **+** icon, navigate to where you saved the illu-plugins cloned repo and select **build.gradle**
+
+[[https://i.imgur.com/NjpWQfU.png|add build.gradle]]
