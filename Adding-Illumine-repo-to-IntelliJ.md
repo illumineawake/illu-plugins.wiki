@@ -30,6 +30,6 @@ Contributing is highly encouraged and what this entire repository and community 
 
 **URL:** Your forked repository URL, e.g. : github.com/illumineawake/illu-plugins-fork
 
-**Directory: **Your filepath, this can be anything but make sure you know where it is!
+**Directory:** Your filepath, this can be anything but make sure you know where it is!
 
 [[https://i.imgur.com/a9itnm9.png|New from Git]]
