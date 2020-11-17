@@ -39,4 +39,4 @@ Contributing is highly encouraged and what this entire repository and community 
 
 4. Back in the IntelliJ project window containing the OPRS client and official OPRS plugins on the Gradle pane (Right-hand side) click the **+** icon, navigate to where you saved the illu-plugins cloned repo and select **build.gradle**
 
-[[https://i.imgur.com/NjpWQfU.png|add build.gradle]]
+[[https://i.imgur.com/ycNEGtO.png|add build.gradle]]
