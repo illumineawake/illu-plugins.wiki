@@ -24,3 +24,9 @@ And my OPRS client Run command looks like:
 ### Forking
 If you think you might add changes or updates to any of the Illumine plugins (iUtils, iPowerskiller etc.) you will need to Fork my repository and use the URL of your fork instead of the URL for this repository when adding it to IntelliJ. To fork my repo, go to my repository in github and click **Fork** at the top right.
 Contributing is highly encouraged and what this entire repository and community is about.
+
+1. In IntellIj create a new project using **File -> New -> New Project from Version Control**
+2. In the following window
+**URL: **Your forked repository URL, e.g. : github.com/illumineawake/illu-plugins-fork
+**Directory: **Your filepath, this can be anything but make sure you know where it is!
+![New from Git](https://imgur.com/a/5G2UMTv)
