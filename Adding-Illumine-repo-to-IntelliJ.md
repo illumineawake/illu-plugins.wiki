@@ -32,4 +32,4 @@ Contributing is highly encouraged and what this entire repository and community 
 
 * **Directory:** Your filepath, this can be anything but make sure you know where it is!
 
-[[https://i.imgur.com/a9itnm9.png|New from Git]]
+[[https://i.imgur.com/hpLEzvQ.png|New from Git]]
