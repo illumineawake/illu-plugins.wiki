@@ -46,9 +46,11 @@ Contributing is highly encouraged and what this entire repository and community 
 `PLUGIN_DEVELOPMENT_PATH=../plugins\;../illu-plugins`
 [[https://i.imgur.com/uo8LyMZ.png|illu environment run]]
 
-### Add Owain's repo/Chin Break Handler
+### 7. Add Owain's repo/Chin Break Handler
 Spend a brief moment thinking you're done, accept you're wrong, then proceed with:
  
-Repeat steps **1-6** but instead of my repo use **Owain's** repo. This is to ensure you can use chin-break handler and all plugins that rely on chin break-handler.
+Repeat steps **1-6** but instead of my repo use **Owain's** repo. This will add Owain's repository to your IntelliJ OPRS project window and ensure you can use chin-break handler and all plugins that rely on chin break-handler.
 
-The Github URL to create your new project with is: **https://github.com/Owain94/OpenOSRS-external-plugins**
+The Github URL to create your new project for Owain's is: **https://github.com/Owain94/OpenOSRS-external-plugins**
+
+### The home stretch
