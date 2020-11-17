@@ -87,7 +87,7 @@ Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLoca
 
 12. Run OPRS Client, if setup correctly all of the OPRS official plugins, Illumine Plugins and Owain's plugins should have loaded
 
-# FAQ/TROUBLESHOOTING
+# FAQ/Troubleshooting
 
 **When trying to build I get a "Could not find any version that matches" error**
 [[https://i.imgur.com/uRcQjMb.png|Version Error]]
