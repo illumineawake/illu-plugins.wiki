@@ -19,3 +19,7 @@ And my OPRS client Run command looks like:
 
 ***
 
+# Adding the Illumine repo into IntelliJ
+
+If you think you might add changes or updates to any of the Illumine plugins (iUtils, iPowerskiller etc.) you will need to Fork my repository and use the URL of your fork instead of the URL for this repository when adding it to IntelliJ. To fork my repo, go to my repository in github and click **Fork** at the top right.
+Contributing is highly encouraged and what this entire repository and community is about.
