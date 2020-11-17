@@ -27,6 +27,6 @@ Contributing is highly encouraged and what this entire repository and community 
 
 1. In IntellIj create a new project using **File -> New -> New Project from Version Control**
 2. In the following window
-**URL: **Your forked repository URL, e.g. : github.com/illumineawake/illu-plugins-fork
+**URL:** Your forked repository URL, e.g. : github.com/illumineawake/illu-plugins-fork
 **Directory: **Your filepath, this can be anything but make sure you know where it is!
 [[https://i.imgur.com/a9itnm9.png|New from Git]]
