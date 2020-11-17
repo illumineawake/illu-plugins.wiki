@@ -10,9 +10,7 @@ On the next tutorial, follow all steps until you reach "**Using your locally bui
 
 After successfully completing both tutorials this is what my IntelliJ setup looks like (Note that **BOTH the OPRS client and OPRS plugins project are in the same intellij project window.** Your project names will vary)
 
-![Start Project](https://imgur.com/a/k96Xevg)
-
-[[https://i.imgur.com/K99bKu0.png|alt=octocat]]
+[[https://i.imgur.com/K99bKu0.png|Start Project]]
 
 And my OPRS client Run command looks like:
 [Start Run Goal](https://imgur.com/a/OikWK1l)
