@@ -43,4 +43,8 @@ Contributing is highly encouraged and what this entire repository and community 
 
 5. Edit your OPRS Client Run configuration
 
-[[https://i.imgur.com/DJkk8MC.png||Edit Run Config]]
+[[https://i.imgur.com/DJkk8MC.png|Edit Run Config]]
+
+6. Add your **illu-plugins** path to your environment variables. Ensure you use a semicolon and no spaces between multiple directories. e.g.
+`PLUGIN_DEVELOPMENT_PATH=../plugins\;../illu-plugins`
+[[https://i.imgur.com/uo8LyMZ.png|illu environment run]]
