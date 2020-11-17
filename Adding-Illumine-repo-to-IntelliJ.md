@@ -94,7 +94,7 @@ Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLoca
 
 It is important to understand what this error is telling you, you will come across it again. In the screenshot above the error is essentially saying:
 
--I am looking for Version **3.4.5+**, but I can only find version 3.5.3. To resolve this we simply need to find where our project is referencing the old version (**3.4.5**) and tell it to look for the new version (**3.5.3**)
+I am looking for Version **3.4.5+**, but I can only find version 3.5.3. To resolve this we simply need to find where our project is referencing the old version (**3.4.5**) and tell it to look for the new version (**3.5.3**)
 
 1.  In the Project Panel (left-hand side) right click the Project that is causing the issue. In this case it's illu-plugins, I know this as in the error it is referencing **botUtils** which is an Illumine Plugins plugin.
 
