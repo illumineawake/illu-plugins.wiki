@@ -76,6 +76,7 @@ Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLoca
 [[https://i.imgur.com/MZdLL0x.png|Reload All Gradle Projects]]
 
 **YOU MAY RECEIVE A VERSION MISMATCH ERROR ON THE NEXT STEP. IF YOU DO PROCEED TO TROUBLESHOOTING/FAQ**
+
 11. Now repeat steps **8, 9 and 10** for the Illumine Plugins repo i.e.
 * Expand Illumine Plugins - **Tasks -> build -> build** Run this
 * Again under Illumine Plugins - **Tasks -> publishing -> publishToMavenLocal** Run This
@@ -83,3 +84,28 @@ Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLoca
 
 **IF YOU RECEIVE THE BELOW ERROR PROCEED TO TROUBLESHOOTING/FAQ**
 [[https://i.imgur.com/uRcQjMb.png|Version Error]]
+
+12. Run OPRS Client, if setup correctly all of the OPRS official plugins, Illumine Plugins and Owain's plugins should have loaded
+
+# FAQ/TROUBLESHOOTING
+
+**When trying to build I get a "Could not find any version that matches" error**
+[[https://i.imgur.com/uRcQjMb.png|Version Error]]
+
+It is important to understand what this error is telling you, you will come across it again. In the screenshot above the error is essentially saying:
+
+-I am looking for Version **3.4.5+**, but I can only find version 3.5.3. To resolve this we simply need to find where our project is referencing the old version (**3.4.5**) and tell it to look for the new version (**3.5.3**)
+
+1.  In the Project Panel (left-hand side) right click the Project that is causing the issue. In this case it's illu-plugins, I know this as in the error it is referencing **botUtils** which is an Illumine Plugins plugin.
+
+2. Click **Find In Path...**
+
+[[https://i.imgur.com/MKCUcnj.png|Find in path]]
+
+3. Search the old version number **(3.4.5)** our project is referencing and it should take you to a file called **Dependencies.kt**
+
+4. change the old value of **3.4.5** to the new value **3.5.3**
+
+[[https://i.imgur.com/SGaKtft.png|Updated version number]]
+
+You should now be able to successfully build!
