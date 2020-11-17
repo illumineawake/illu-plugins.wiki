@@ -13,7 +13,7 @@ After successfully completing both tutorials this is what my IntelliJ setup look
 [[https://i.imgur.com/K99bKu0.png|Start Project]]
 
 And my OPRS client Run command looks like:
-[Start Run Goal](https://imgur.com/a/OikWK1l)
+[[https://i.imgur.com/2YLadEI.png|Start Run Goal]]
 
 **IF YOU CANNOT BUILD AND RUN THE OPRS CLIENT AND OPRS OFFICIAL PLUGINS IN INTELLIJ DO NOT PROCEED BEYOND THIS POINT**
 
@@ -29,4 +29,4 @@ Contributing is highly encouraged and what this entire repository and community 
 2. In the following window
 **URL: **Your forked repository URL, e.g. : github.com/illumineawake/illu-plugins-fork
 **Directory: **Your filepath, this can be anything but make sure you know where it is!
-![New from Git](https://imgur.com/a/5G2UMTv)
+[[https://i.imgur.com/a9itnm9.png|New from Git]]
