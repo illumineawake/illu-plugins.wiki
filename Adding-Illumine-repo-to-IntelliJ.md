@@ -12,6 +12,8 @@ After successfully completing both tutorials this is what my IntelliJ setup look
 
 ![Start Project](https://imgur.com/a/k96Xevg)
 
+[[https://i.imgur.com/K99bKu0.png|alt=octocat]]
+
 And my OPRS client Run command looks like:
 [Start Run Goal](https://imgur.com/a/OikWK1l)
 
