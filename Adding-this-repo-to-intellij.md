@@ -10,3 +10,5 @@ On the next tutorial, follow all steps until you reach "**Using your locally bui
 2. [Building the official OPRS plugins with IntelliJ IDEA](https://github.com/open-osrs/runelite/wiki/Building-the-plugins-with-IntelliJ-IDEA)
 
 **IF YOU CANNOT BUILD AND RUN THE OPRS CLIENT AND OPRS OFFICIAL PLUGINS IN INTELLIJ DO NOT PROCEED BEYOND THIS POINT**
+
+***
