@@ -62,6 +62,9 @@ If you have successfully completed the above steps in your OPRS IntelliJ project
 
 [[https://i.imgur.com/bQyxY9u.png|All setup projects]]
 
+Your OPRS Client Run command should now include Owain's repo and look similar to:
+[[https://i.imgur.com/9wltUP6.png|Run with Owain]]
+
 8. In the Gradle sidebar, expand Owain's repo and navigate **Tasks -> build -> build -> right click Run**
 
 [[https://i.imgur.com/qhGZe29.png|Build Owain]]
@@ -85,7 +88,8 @@ Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLoca
 **IF YOU RECEIVE THE BELOW ERROR PROCEED TO TROUBLESHOOTING/FAQ**
 [[https://i.imgur.com/uRcQjMb.png|Version Error]]
 
-12. Run OPRS Client, if setup correctly all of the OPRS official plugins, Illumine Plugins and Owain's plugins should have loaded
+12. Run OPRS Client, if setup correctly all of the OPRS official plugins, Illumine Plugins and Owain's plugins should have loaded. **YOU ARE DONE!** BUT, you probably want to know how to make your own project that can use iUtils and other plugins like Chin Break Handler. Follow the tutorial below:
+**tutorial to come**
 
 # FAQ/Troubleshooting
 
