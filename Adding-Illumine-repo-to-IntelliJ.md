@@ -26,7 +26,10 @@ If you think you might add changes or updates to any of the Illumine plugins (iU
 Contributing is highly encouraged and what this entire repository and community is about.
 
 1. In IntellIj create a new project using **File -> New -> New Project from Version Control**
-2. In the following window
+2. In the following window provide the **URL**, **Directory **and click **Clone**
+
 **URL:** Your forked repository URL, e.g. : github.com/illumineawake/illu-plugins-fork
+
 **Directory: **Your filepath, this can be anything but make sure you know where it is!
+
 [[https://i.imgur.com/a9itnm9.png|New from Git]]
