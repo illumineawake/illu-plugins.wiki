@@ -9,7 +9,6 @@ On the next tutorial, follow all steps until you reach "**Using your locally bui
 2. [Building the official OPRS plugins with IntelliJ IDEA](https://github.com/open-osrs/runelite/wiki/Building-the-plugins-with-IntelliJ-IDEA)
 
 After successfully completing both tutorials this is what my IntelliJ setup looks like (Note that **BOTH the OPRS client and OPRS plugins project are in the same intellij project window.** Your project names will vary)
-
 [[https://i.imgur.com/K99bKu0.png|Start Project]]
 
 And my OPRS client Run command looks like:
@@ -32,17 +31,14 @@ Contributing is highly encouraged and what this entire repository and community 
 * **URL:** Your forked repository URL, e.g. : github.com/illumineawake/illu-plugins-fork
 
 * **Directory:** Your filepath, this can be anything but make sure you know where it is!
-
 [[https://i.imgur.com/hpLEzvQ.png|New from Git]]
 
 3. The project will open in a new IntelliJ window. Wait for it to finish loading (small loading bar down the bottom right) then close this Project window.
 
 4. Back in the IntelliJ project window containing the OPRS client and official OPRS plugins on the Gradle pane (Right-hand side) click the **+** icon, navigate to where you saved the illu-plugins cloned repo and select **build.gradle**
-
 [[https://i.imgur.com/ycNEGtO.png|add build.gradle]]
 
 5. Edit your OPRS Client Run configuration
-
 [[https://i.imgur.com/DJkk8MC.png|Edit Run Config]]
 
 6. Add your **illu-plugins** path to your environment variables. Ensure you use a semicolon and no spaces between multiple directories. e.g.
