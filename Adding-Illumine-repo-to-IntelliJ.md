@@ -54,3 +54,28 @@ Repeat steps **1-6** but instead of my repo use **Owain's** repo. This will add 
 The Github URL to create your new project for Owain's is: **https://github.com/Owain94/OpenOSRS-external-plugins**
 
 ### The home stretch
+If you have successfully completed the above steps in your OPRS IntelliJ project window you should now see:
+* OPRS Client
+* OPRS Official Plugins
+* Illu-plugins
+* Owain's external repo containing chin break handler (OpenOSRS-external-plugins)
+
+[[https://i.imgur.com/bQyxY9u.png|All setup projects]]
+
+8. In the Gradle sidebar, expand Owain's repo and navigate **Tasks -> build -> build -> right click Run**
+
+[[https://i.imgur.com/qhGZe29.png|Build Owain]]
+
+9.After successfully building Owain's repo, you need to run the **publishToMavenLocal **task to allow the other projects to see it.
+Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLocal** Run this
+
+[[https://i.imgur.com/3EYWKuz.png|Owain publishToMavenLocal]]
+
+10. Reload All Gradle Projects by clicking the "Refresh" icon in the Gradle pane
+
+[[https://i.imgur.com/MZdLL0x.png|Reload All Gradle Projects]]
+
+11. Now repeat steps **8, 9 and 10** for the Illumine Plugins repo i.e. 
+11.1) Expand Illumine Plugins - **Tasks -> build -> build** Run this
+11.2) Again under Illumine Plugins - **Tasks -> publishing -> publishToMavenLocal** Run This
+11.3) Reload All Gradle Projects
