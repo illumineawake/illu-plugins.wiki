@@ -76,9 +76,6 @@ Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLoca
 [[https://i.imgur.com/MZdLL0x.png|Reload All Gradle Projects]]
 
 11. Now repeat steps **8, 9 and 10** for the Illumine Plugins repo i.e.
- 
-11.1) Expand Illumine Plugins - **Tasks -> build -> build** Run this
-
-11.2) Again under Illumine Plugins - **Tasks -> publishing -> publishToMavenLocal** Run This
-
-11.3) Reload All Gradle Projects
+* Expand Illumine Plugins - **Tasks -> build -> build** Run this
+* Again under Illumine Plugins - **Tasks -> publishing -> publishToMavenLocal** Run This
+* Reload All Gradle Projects
