@@ -78,14 +78,14 @@ Again under Owain's repo navigate to **Tasks -> publishing -> publishToMavenLoca
 
 [[https://i.imgur.com/MZdLL0x.png|Reload All Gradle Projects]]
 
-**YOU MAY RECEIVE A VERSION MISMATCH ERROR ON THE NEXT STEP. IF YOU DO PROCEED TO TROUBLESHOOTING/FAQ**
+**YOU MAY RECEIVE A VERSION MISMATCH ERROR ON THE NEXT STEP. IF YOU DO PROCEED TO TROUBLESHOOTING/FAQ (then return to here)**
 
 11. Now repeat steps **8, 9 and 10** for the Illumine Plugins repo i.e.
 * Expand Illumine Plugins - **Tasks -> build -> build** Run this
 * Again under Illumine Plugins - **Tasks -> publishing -> publishToMavenLocal** Run This
 * Reload All Gradle Projects
 
-**IF YOU RECEIVE THE BELOW ERROR PROCEED TO TROUBLESHOOTING/FAQ**
+**IF YOU RECEIVE THE BELOW ERROR PROCEED TO TROUBLESHOOTING/FAQ (then return to here)**
 [[https://i.imgur.com/uRcQjMb.png|Version Error]]
 
 12. Run OPRS Client, if setup correctly all of the OPRS official plugins, Illumine Plugins and Owain's plugins should have loaded. **YOU ARE DONE!** BUT, you probably want to know how to make your own project that can use iUtils and other plugins like Chin Break Handler. Follow the tutorial below:
